@@ -1,1 +1,1 @@
-# muse-nexus-pro
+# Muse Nexus Pro - installer releases
